@@ -3,204 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ivo Varsakevski · ITIL 4 Managing Professional</title>
-  <meta name="description" content="ITIL 4 Managing Professional & ITIL 4 Leader with 12+ years of experience improving IT services and ITSM practices. Based in Amsterdam.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <title>Ivo Varsakevski · ITIL 4 Master</title>
+  <meta name="description" content="ITIL 4 Master with 10+ years in IT support and IT service management: service levels, ownership and software license governance. Based in Amsterdam.">
   <link rel="canonical" href="https://varsakevski.com/">
-  <meta property="og:title" content="Ivo Varsakevski · ITSM consultant">
-  <meta property="og:description" content="ITIL 4 Managing Professional & ITIL 4 Leader, Amsterdam.">
-  <meta property="og:image" content="https://varsakevski.com/card.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ivo Varsakevski · IT Service Management">
+  <meta property="og:description" content="ITIL 4 Master, Amsterdam.">
+  <meta property="og:image" content="https://varsakevski.com/photo.jpg">
+  <meta property="og:image:width" content="480">
+  <meta property="og:image:height" content="480">
+  <meta property="og:image:alt" content="Portrait of Ivo Varsakevski">
   <meta property="og:url" content="https://varsakevski.com/">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="color-scheme" content="light">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
-  <style>
-    :root {
-      --paper: #eceee9;   /* page background */
-      --sheet: #fafbf8;   /* form surface, diagram plate */
-      --ink: #1f2428;     /* text, 13.4:1 on paper */
-      --slate: #545c64;   /* secondary text, 5.8:1 on paper */
-      --flow: #24479c;    /* chain lines, links, button, 7.3:1 on paper */
-      --amber: #9c4a06;   /* the improvement loop only, 5.3:1 on paper */
-      --rule: #c9cec6;    /* hairlines (decorative) */
-      --field: #767d84;   /* form field borders, 3.6:1 on sheet */
-      --max: 1120px;
-      --font: "Mona Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font: 400 17px/1.6 var(--font);
-      font-stretch: 100%;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--flow); text-underline-offset: 3px; }
-    :focus-visible { outline: 2px solid var(--flow); outline-offset: 3px; }
-
-    .skip {
-      position: absolute; left: 16px; top: -60px; z-index: 20;
-      background: var(--flow); color: #fff; padding: 8px 14px; border-radius: 6px; text-decoration: none;
-    }
-    .skip:focus { top: 12px; }
-
-    /* nav */
-    nav {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(236,238,233,.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--rule);
-    }
-    nav .inner {
-      max-width: var(--max); margin: 0 auto; padding: 14px 24px;
-      display: flex; justify-content: space-between; align-items: center; gap: 16px;
-    }
-    nav .name { font-weight: 650; font-stretch: 112%; font-size: 17px; text-decoration: none; color: var(--ink); }
-    nav ul { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; }
-    nav ul a { color: var(--slate); text-decoration: none; font-size: 15px; font-weight: 500; }
-    nav ul a:hover { color: var(--ink); }
-
-    main { max-width: var(--max); margin: 0 auto; padding: 0 24px 72px; }
-    section { scroll-margin-top: 64px; }
-
-    h1, h2, h3 { margin: 0; line-height: 1.1; font-weight: 650; }
-    h1 { font-size: clamp(52px, 9vw, 96px); font-stretch: 125%; letter-spacing: -.02em; }
-    h2 { font-size: clamp(30px, 4vw, 40px); font-stretch: 118%; letter-spacing: -.01em; margin-bottom: 20px; }
-    h3 { font-size: 20px; font-stretch: 110%; }
-    p { margin: 0 0 16px; max-width: 66ch; }
-    .muted { color: var(--slate); }
-
-    /* hello */
-    .hello { padding: 80px 0 72px; border-bottom: 1px solid var(--rule); }
-    .hello-head { display: flex; align-items: center; gap: 28px; margin-bottom: 28px; }
-    .photo {
-      flex: none; width: 96px; height: 96px; border-radius: 50%;
-      background: var(--sheet); border: 1px solid var(--rule);
-      display: grid; place-items: center; overflow: hidden; position: relative;
-      font-size: 30px; font-weight: 600; font-stretch: 125%; color: var(--flow);
-    }
-    .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .lead { font-size: clamp(19px, 2.2vw, 23px); line-height: 1.5; max-width: 40ch; margin-bottom: 24px; }
-    .creds { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 28px; color: var(--slate); font-size: 16px; }
-    .creds li { position: relative; }
-    .creds li + li::before {
-      content: ""; position: absolute; left: -16px; top: 50%;
-      width: 4px; height: 4px; border-radius: 50%; background: var(--rule); transform: translateY(-50%);
-    }
-
-    /* work */
-    .work { padding: 72px 0 0; }
-    .work-intro { display: grid; grid-template-columns: 7fr 4fr; gap: 24px 48px; align-items: start; }
-    .platforms { margin: 6px 0 0; padding: 0; list-style: none; border-left: 2px solid var(--flow); padding-left: 18px; }
-    .platforms li { font-weight: 550; font-stretch: 105%; line-height: 1.9; }
-    .platforms-label { display: block; color: var(--slate); font-size: 15px; margin-bottom: 4px; }
-    .work h3 { margin: 56px 0 8px; }
-    .chain-note { color: var(--slate); margin-bottom: 36px; }
-
-    /* the value chain */
-    .chain-wrap { position: relative; }
-    .flow-line {
-      position: absolute; background: var(--flow); pointer-events: none;
-      transition: transform 1.2s cubic-bezier(.4,0,.2,1);
-    }
-    .chain { list-style: none; margin: 0; padding: 0; position: relative; }
-    .activity { position: relative; }
-    .activity h4 {
-      margin: 0; font-size: 17px; line-height: 1.2; font-weight: 650; font-stretch: 82%;
-      color: var(--ink);
-    }
-    .node {
-      position: absolute; width: 16px; height: 16px; border-radius: 50%;
-      border: 2px solid var(--flow); background: var(--flow);
-      transition: background-color .25s ease;
-    }
-    .activity.improve .node { border-color: var(--amber); background: var(--amber); }
-    .tasks { list-style: none; margin: 10px 0 0; padding: 0; }
-    .tasks li { font-size: 15px; line-height: 1.45; padding: 7px 0; border-top: 1px solid var(--rule); }
-    .tasks li:first-child { border-top: 0; }
-    .tasks small { display: block; color: var(--slate); font-size: 13.5px; margin-top: 2px; }
-    .loop {
-      max-width: none; margin-top: 32px; padding-top: 12px; border-top: 2px solid var(--amber);
-      color: var(--amber); font-weight: 550; font-size: 15px;
-    }
-    .loop::before { content: "↺ "; }
-
-    /* vertical chain (phones and tablets) */
-    .flow-line { left: 7px; top: 8px; bottom: 8px; width: 2px; transform-origin: top; }
-    .activity { padding: 0 0 28px 40px; }
-    .activity:last-child { padding-bottom: 0; }
-    .node { left: 0; top: 2px; }
-    /* stop the vertical line at the last node */
-    .activity:last-child::before {
-      content: ""; position: absolute; left: 0; top: 18px; bottom: 0; width: 16px; background: var(--paper);
-    }
-
-    /* horizontal chain (desktop) */
-    @media (min-width: 960px) {
-      .chain { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0 20px; padding-top: 36px; }
-      .flow-line { left: 0; right: 0; top: 7px; bottom: auto; width: auto; height: 2px; transform-origin: left; }
-      .activity { padding: 0; }
-      .activity:last-child::before { content: none; }
-      .node { top: -36px; left: 0; }
-      .activity h4 { min-height: 2.4em; }
-      .tasks { border-top: 2px solid var(--ink); padding-top: 4px; }
-    }
-
-    /* draw-in animation: only when JS runs and motion is allowed */
-    @media (prefers-reduced-motion: no-preference) {
-      .js .chain-wrap.pending .flow-line { transform: scaleY(0); }
-      .js .chain-wrap.pending .node { background: var(--paper); }
-      @media (min-width: 960px) {
-        .js .chain-wrap.pending .flow-line { transform: scaleX(0); }
-      }
-    }
-
-    /* contact */
-    .contact { padding: 88px 0 0; display: grid; grid-template-columns: 5fr 7fr; gap: 32px 56px; align-items: start; }
-    form {
-      background: var(--sheet); border: 1px solid var(--rule); border-radius: 8px;
-      padding: 28px; display: grid; gap: 16px;
-    }
-    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    label { display: grid; gap: 6px; font-size: 15px; font-weight: 550; }
-    input, textarea {
-      font: inherit; font-weight: 400; color: var(--ink); background: #fff;
-      border: 1px solid var(--field); border-radius: 6px; padding: 11px 13px; width: 100%;
-    }
-    [aria-invalid="true"] { border-color: var(--amber); }
-    input:focus, textarea:focus { outline: 2px solid var(--flow); outline-offset: 1px; border-color: var(--flow); }
-    textarea { min-height: 150px; resize: vertical; }
-    .hp { position: absolute; left: -9999px; }
-    button {
-      justify-self: start; font: inherit; font-weight: 600; font-stretch: 108%; color: #fff; background: var(--flow);
-      border: 0; border-radius: 6px; padding: 12px 24px; cursor: pointer;
-    }
-    button:hover { background: #1b3778; }
-    button:disabled { opacity: .6; cursor: default; }
-    #form-status { font-size: 15px; margin: 0; min-height: 1em; }
-    .alt-contact { margin-top: 16px; font-size: 15px; }
-
-    footer { max-width: var(--max); margin: 0 auto; padding: 0 24px 48px; color: var(--slate); font-size: 14px; }
-    footer .inner { border-top: 1px solid var(--rule); padding-top: 28px; }
-
-    @media (max-width: 800px) {
-      .work-intro, .contact { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 640px) {
-      nav ul { gap: 16px; }
-      .hello { padding: 48px 0 56px; }
-      .hello-head { gap: 18px; margin-bottom: 20px; }
-      .photo { width: 64px; height: 64px; font-size: 22px; }
-      .work { padding-top: 56px; }
-      .contact { padding-top: 64px; }
-      .row { grid-template-columns: 1fr; }
-      form { padding: 20px; }
-    }
-  </style>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ivo Varsakevski",
+    "url": "https://varsakevski.com/",
+    "image": "https://varsakevski.com/photo.jpg",
+    "sameAs": ["https://www.linkedin.com/in/ivo-varsakevski"],
+    "description": "ITIL 4 Master with 10+ years in IT support and IT service management.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL" },
+    "knowsAbout": ["IT service management", "ITIL 4", "Service level management", "Software license governance"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -211,6 +44,7 @@
       <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#writing">Writing</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -221,16 +55,17 @@
     <section id="home" class="hello">
       <div class="hello-head">
         <div class="photo">
-          <!-- Put your photo in the repo as photo.jpg. If it's missing, the initials show instead. -->
-          <img src="photo.jpg" alt="Portrait of Ivo Varsakevski" onerror="this.remove()">
+          <!-- photo.jpg: same photo as LinkedIn, 480×480. If it's ever missing, the initials show instead. -->
+          <img src="photo.jpg" alt="Portrait of Ivo Varsakevski" width="96" height="96" decoding="async">
           <span aria-hidden="true">IV</span>
         </div>
         <h1>Hello</h1>
       </div>
-      <p class="lead">I'm Ivo, an ITIL 4 Managing Professional and ITIL 4 Leader with over 12 years of experience improving IT services and ITSM practices.</p>
+      <p class="lead">I'm Ivo, an ITIL® 4 Master based in Amsterdam. For over ten years I've worked in IT support and IT service management, from the service desk to enterprise service governance. Today I manage service levels for around 40 enterprise applications at one of Europe's largest energy companies.</p>
+      <p class="second">Most IT service problems aren't technology problems. They're clarity problems: who owns the service, who is accountable when it breaks, and whether the process still matches how the team works. That's the part of the job I care about most.</p>
       <ul class="creds">
-        <li>ITIL 4 Managing Professional</li>
-        <li>ITIL 4 Leader</li>
+        <li>ITIL 4 Master</li>
+        <li>ITIL 4 Managing Professional · Strategic Leader · Practice Manager</li>
         <li>Amsterdam, NL</li>
       </ul>
     </section>
@@ -239,19 +74,19 @@
     <section id="work" class="work">
       <h2>Work</h2>
       <div class="work-intro">
-        <p>I combine strategic ITIL leadership with hands-on experience in the tools teams actually use, covering process design, tool configuration, governance, documentation and continual improvement. The focus is always on clear value, transparency and measurable outcomes.</p>
+        <p>I work across the whole service lifecycle: agreeing service levels, making ownership clear, keeping documentation and licenses in order, and improving step by step. The focus is always on clear value, transparency and results people can see.</p>
         <div>
-          <span class="platforms-label">Platforms</span>
+          <span class="platforms-label">Tools I work with</span>
           <ul class="platforms">
-            <li>ServiceNow</li><li>Jira Service Management</li><li>Freshservice</li>
+            <li>Jira</li><li>Freshservice</li><li>Microsoft Power Platform</li><li>Intune</li>
           </ul>
         </div>
       </div>
 
-      <h3>What I can help you with</h3>
+      <h3>What I work on</h3>
       <p class="chain-note">Mapped to the activities of the ITIL 4 service value chain.</p>
 
-      <!-- Each service sits under one activity. To move one, move its <li>. -->
+      <!-- Each item sits under one activity. To move one, move its <li>. -->
       <div class="chain-wrap" id="chain">
         <span class="flow-line" aria-hidden="true"></span>
         <ul class="chain">
@@ -259,46 +94,46 @@
             <span class="node" aria-hidden="true"></span>
             <h4>Plan</h4>
             <ul class="tasks">
-              <li>Operational maturity assessments</li>
+              <li>Service ownership and accountability<small>A RASCI model adopted across four business and IT teams, covering 40+ SLAs</small></li>
             </ul>
           </li>
           <li class="activity">
             <span class="node" aria-hidden="true"></span>
             <h4>Engage</h4>
             <ul class="tasks">
-              <li>Workshops, facilitation and stakeholder engagement</li>
+              <li>Stakeholder management with system and business owners<small>A quarterly review cadence that kept system owner data above 95% accurate through a reorganization</small></li>
             </ul>
           </li>
           <li class="activity">
             <span class="node" aria-hidden="true"></span>
             <h4>Design &amp; transition</h4>
             <ul class="tasks">
-              <li>ITIL-based process design<small>Incident, Problem, Change, Request, Knowledge, CMDB</small></li>
-              <li>Service catalog structure and documentation</li>
+              <li>Service level agreements and documentation<small>SLA documentation for around 30 legacy systems, now the team's standard</small></li>
+              <li>Service catalog structure<small>A rebuilt self-service catalog offering, in multiple languages</small></li>
+              <li>Application package lifecycle and versioning</li>
             </ul>
           </li>
           <li class="activity">
             <span class="node" aria-hidden="true"></span>
             <h4>Obtain/build</h4>
             <ul class="tasks">
-              <li>ServiceNow or Jira configuration<small>Workflows, SLAs, forms, automation</small></li>
-              <li>ITAM/SAM process development and license optimization</li>
-              <li>Application lifecycle and vendor management</li>
+              <li>Software license governance<small>Renewal automation on Microsoft Power Platform: no missed renewals</small></li>
+              <li>Vendor management and license compliance<small>Suppliers flag unauthorized purchases directly</small></li>
             </ul>
           </li>
           <li class="activity">
             <span class="node" aria-hidden="true"></span>
             <h4>Deliver &amp; support</h4>
             <ul class="tasks">
-              <li>Service desk optimization and shift-left strategies</li>
-              <li>Knowledge management implementation</li>
+              <li>Service desk management and shift-left</li>
+              <li>Runbooks and knowledge for continuity<small>A deputy runbook covering 39 applications, proven during a full absence</small></li>
             </ul>
           </li>
           <li class="activity improve">
             <span class="node" aria-hidden="true"></span>
             <h4>Improve</h4>
             <ul class="tasks">
-              <li>Continual improvement initiatives</li>
+              <li>Continual improvement of known errors and problem trends</li>
             </ul>
           </li>
         </ul>
@@ -306,15 +141,26 @@
       <p class="loop">Improvement feeds back into every activity.</p>
     </section>
 
+    <!-- WRITING -->
+    <section id="writing" class="writing">
+      <h2>Writing</h2>
+      <p class="intro">Practical ITIL, without the jargon.</p>
+      <ul class="pieces">
+        <li>
+          <h3>Cyber incident? Your first hour</h3>
+          <p>A six-page playbook for small businesses without a security team, built on the ITIL 4 approach to security incidents.</p>
+          <a href="first-hour-playbook.pdf">Read the PDF</a>
+        </li>
+      </ul>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact" class="contact">
       <div>
         <h2>Contact</h2>
-        <p class="muted">Feel free to reach out.</p>
-        <!-- TODO: add a reply-time promise here, e.g. "I reply within N working days." (Ivo to confirm) -->
-        <!-- Optional: uncomment and add your LinkedIn / email
-        <p class="alt-contact">Or find me on <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>.</p>
-        -->
+        <p class="muted">Happy to connect with people who care about making IT services work.</p>
+        <p class="muted">I usually reply within a few working days.</p>
+        <p class="alt-contact">Or find me on <a href="https://www.linkedin.com/in/ivo-varsakevski" rel="noopener noreferrer">LinkedIn</a>.</p>
       </div>
 
       <!-- Formspree form "meakzkky". The action/method also work without JavaScript. -->
@@ -332,62 +178,10 @@
   </main>
 
   <footer>
-    <div class="inner">© <span id="year"></span> Ivo Varsakevski, Amsterdam</div>
-    <!-- TODO: trademark note, e.g. "ITIL® is a registered trademark of PeopleCert." Check the exact wording PeopleCert asks for before making it visible. -->
+    <div class="inner">
+      <p>© <span id="year"></span> Ivo Varsakevski, Amsterdam</p>
+      <p>ITIL® is a registered trademark of PeopleCert. All rights reserved.</p>
+    </div>
   </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Draw the value chain once when it scrolls into view (skipped for reduced motion)
-    (function () {
-      var wrap = document.getElementById('chain');
-      if (!('IntersectionObserver' in window) ||
-          window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      var nodes = wrap.querySelectorAll('.node');
-      wrap.classList.add('pending');
-      nodes.forEach(function (n, i) { n.style.transitionDelay = (0.1 + i * 0.2) + 's'; });
-      var io = new IntersectionObserver(function (entries) {
-        if (entries[0].isIntersecting) {
-          wrap.classList.remove('pending');
-          io.disconnect();
-        }
-      }, { threshold: 0.35 });
-      io.observe(wrap);
-    })();
-
-    // Send the form without leaving the page
-    (function () {
-      var form = document.getElementById('contact-form');
-      var status = document.getElementById('form-status');
-      var btn = form.querySelector('button');
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var fields = form.querySelectorAll('input[name], textarea[name]');
-        fields.forEach(function (f) { f.removeAttribute('aria-invalid'); });
-        btn.disabled = true;
-        status.textContent = 'Sending…';
-        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-          .then(function (r) {
-            if (r.ok) { form.reset(); status.textContent = 'Thanks! I will get back to you soon.'; return; }
-            // Formspree answers errors as { errors: [{ field?, message }] }
-            return r.json().catch(function () { return {}; }).then(function (data) {
-              var errs = (data && Array.isArray(data.errors)) ? data.errors : [];
-              errs.forEach(function (err) {
-                var f = err.field && form.querySelector('[name="' + err.field + '"]');
-                if (f) f.setAttribute('aria-invalid', 'true');
-              });
-              status.textContent = errs.length
-                ? errs.map(function (err) {
-                    return err.field ? err.field.charAt(0).toUpperCase() + err.field.slice(1) + ' ' + err.message + '.' : err.message;
-                  }).join(' ')
-                : 'Something went wrong. Please try again later.';
-            });
-          })
-          .catch(function () { status.textContent = 'Network error. Please try again.'; })
-          .finally(function () { btn.disabled = false; });
-      });
-    })();
-  </script>
 </body>
 </html>

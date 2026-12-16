@@ -1,0 +1,38 @@
+# Site checks: HTML validation, link checking and accessibility.
+# Runs on every push and pull request. Nothing here builds or deploys the site.
+name: Site checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Validate HTML
+        run: npx --yes html-validate@11 index.html 404.html
+
+      - name: Check links (local files and #anchors)
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --offline --include-fragments --root-dir "${{ github.workspace }}" --no-progress index.html 404.html
+          fail: true
+
+      - name: Check CNAME
+        run: test "$(tr -d '[:space:]' < CNAME)" = "varsakevski.com"
+
+      - name: Check accessibility (WCAG 2 AA, desktop and 390px)
+        run: |
+          python3 -m http.server 8000 &
+          sleep 2
+          npx --yes pa11y-ci@5 --config .pa11yci.json
