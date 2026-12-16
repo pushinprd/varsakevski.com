@@ -64,7 +64,7 @@ When adding a section, also add it to the nav and give it an `id` plus a matchin
 - Keep the ITIL/ITSM terminology accurate (e.g. "Incident Management", "Change Enablement" in ITIL 4).
 
 ## Open TODOs
-- [ ] Confirm the LinkedIn URL, then uncomment the link in `#contact` and add it as `"sameAs"` in the JSON-LD
+None right now.
 
 ## Workflow
 1. Work on a branch and open a pull request. Merge to `main` **only when Ivo asks**: pushing to `main` publishes the live site.
