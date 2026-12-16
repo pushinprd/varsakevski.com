@@ -85,6 +85,7 @@ p { margin: 0 0 16px; max-width: 66ch; }
   font-size: 30px; font-weight: 600; font-stretch: 125%; color: var(--flow);
 }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo img ~ span { visibility: hidden; } /* initials only show when the photo is missing */
 .lead { font-size: clamp(19px, 2.2vw, 23px); line-height: 1.5; max-width: 44ch; margin-bottom: 20px; }
 .hello .second { color: var(--slate); max-width: 62ch; margin-bottom: 28px; }
 .creds { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 28px; color: var(--slate); font-size: 16px; }

@@ -20,8 +20,9 @@ Hosted for free on **GitHub Pages** at https://varsakevski.com (served from the 
 - `styles.css`: all styles; `main.js`: all behaviour (loaded with `defer`)
 - `404.html`: not-found page (uses absolute `/` paths because Pages serves it at any URL)
 - `fonts/`: Mona Sans woff2 files (Google Fonts' latin and latin-ext subsets) and `OFL.txt` (their license, keep it)
+- `photo.jpg` (480×480 portrait), `first-hour-playbook.pdf` (Writing section)
 - `favicon.svg`, `robots.txt`, `sitemap.xml`, `CNAME`, `.nojekyll`
-- `.github/workflows/checks.yml` + `.htmlvalidate.json`, `.pa11yci.json`, `.lycheeignore`: CI checks
+- `.github/workflows/checks.yml` + `.htmlvalidate.json`, `.pa11yci.json`: CI checks
 
 ## Design system: "the value chain"
 The page's one bold element is an original diagram of the ITIL 4 service value chain (Plan, Engage, Design & transition, Obtain/build, Deliver & support, Improve), with the services listed under the activity they serve. Everything else stays quiet: plain text on paper. The diagram is our own drawing built from HTML lists and CSS, never a copy of PeopleCert's official graphic.
@@ -63,15 +64,13 @@ When adding a section, also add it to the nav and give it an `id` plus a matchin
 - Keep the ITIL/ITSM terminology accurate (e.g. "Incident Management", "Change Enablement" in ITIL 4).
 
 ## Open TODOs
-- [ ] Add `photo.jpg` (same photo as LinkedIn, square), then remove the `photo` line from `.lycheeignore` and add `"image"` to the JSON-LD
 - [ ] Add `card.jpg` (1280×800 social preview image, referenced in the `og:image` meta tag)
-- [ ] Add `first-hour-playbook.pdf`, then uncomment the "Read the PDF" link in `#writing`
 - [ ] Confirm the LinkedIn URL, then uncomment the link in `#contact` and add it as `"sameAs"` in the JSON-LD
 
 ## Workflow
 1. Work on a branch and open a pull request. Merge to `main` **only when Ivo asks**: pushing to `main` publishes the live site.
 2. Check it locally: `python3 -m http.server 8000`, then open http://localhost:8000. Check desktop and a ~390px-wide phone view.
-3. Make sure there are no console errors or CSP violations (a missing `photo.jpg` is expected until it's added).
+3. Make sure there are no console errors or CSP violations.
 4. The "Site checks" GitHub Action must pass: HTML validation (html-validate), local links and #anchors (lychee), CNAME content, and accessibility at WCAG 2 AA (pa11y-ci with axe and HTML_CodeSniffer, desktop and 390px). Never skip or loosen a check to get green.
 5. When adding a page, add it to `sitemap.xml`, the pa11y and lychee checks, and give it the same CSP meta tag.
 
