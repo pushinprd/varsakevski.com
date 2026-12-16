@@ -12,23 +12,36 @@ Hosted for free on **GitHub Pages** at https://varsakevski.com (served from the 
 - Everything currently lives in `index.html` (inline `<style>` and `<script>`). Keep it that way unless the site grows past a single page. Then move the CSS to `styles.css`, but still use no build step.
 - Do not rename or delete `CNAME`. It must contain exactly `varsakevski.com`. Removing it breaks the custom domain.
 - Images go in the repo root (or `images/` if there are many). Compress them before committing: photos under ~300 KB, max ~1600 px wide.
-- The only external resources are Google Fonts (Inter + Fraunces) and Formspree for the form. Don't add trackers, analytics or third-party scripts without asking.
+- The only external resources are Google Fonts (Mona Sans) and Formspree for the form. Don't add trackers, analytics or third-party scripts without asking.
 
-## Design system
-Colours are defined as CSS variables in `:root`. Reuse them rather than hard-coding new colours.
-- Background `--bg` #f6f4ef (warm off-white), cards `--card` #fff, borders `--line` #e4e0d6
-- Text `--ink` #1d2327, secondary `--muted` #5b646b
-- Accent `--accent` #1f5f5b (deep teal), soft accent `--accent-soft` #e3efed
-- Headings: Fraunces (serif). Body: Inter (sans).
-- Content column max-width 760px; layout is mobile-first and collapses to a single column under 640px.
-- Light mode only.
+## Design system: "the value chain"
+The page's one bold element is an original diagram of the ITIL 4 service value chain (Plan, Engage, Design & transition, Obtain/build, Deliver & support, Improve), with the services listed under the activity they serve. Everything else stays quiet: plain text on paper. The diagram is our own drawing built from HTML lists and CSS, never a copy of PeopleCert's official graphic.
+
+Colours are CSS variables in `:root`. Reuse them rather than hard-coding new colours.
+- Background `--paper` #eceee9 (cool grey-green), form surface `--sheet` #fafbf8, hairlines `--rule` #c9cec6, form field borders `--field` #767d84
+- Text `--ink` #1f2428 (13.4:1), secondary `--slate` #545c64 (5.8:1)
+- `--flow` #24479c (7.3:1): chain line, links, button
+- `--amber` #9c4a06 (5.3:1): only the Improve activity and the improvement loop line
+- Every text pair must pass WCAG AA (4.5:1). Calculate it; don't guess.
+
+Type: one family, **Mona Sans** (variable, widths 75–125%). The width axis carries the personality:
+- Expanded (`font-stretch: 125%`), semibold: "Hello" and section headings
+- Normal width: body text at 17px, line-height 1.6, lines under ~70 characters
+- Condensed (`font-stretch: 82%`): activity names in the chain
+- Sentence case everywhere.
+
+Layout: left-aligned, max width 1120px. The chain runs horizontally in six columns at 960px and wider, and turns into a vertical line under 960px. Work intro and Contact use two columns above 800px and one column below. Light mode only.
+
+Motion: one moment only. When the chain scrolls into view, the flow line draws once (~1.2s) and the dots fill in. It's skipped for `prefers-reduced-motion` and when JS is off (the chain is then shown complete). No hover lifts or other decoration.
+
+Avoid these templated defaults: cream + serif + clay-red palettes, grids of identical rounded cards, ALL-CAPS eyebrow labels, numbering things that aren't a sequence, big-stat heroes ("12+ years"), arrows in buttons.
 
 ## Page structure
-1. Sticky nav: name + anchor links (Home / Work / Contact)
-2. `#home`: round photo (`photo.jpg`, falls back to "IV" initials if missing), "Hello", intro, badges
-3. `#work`: intro paragraph, tool chips (ServiceNow, Jira Service Management, Freshservice), "What I can help you with" grid of 10 services
-4. `#contact`: Formspree form (name, email, message, `_gotcha` honeypot), submitted via fetch with an inline status message
-5. Footer with auto-updating year
+1. Skip link, then sticky nav: name + anchor links (Home / Work / Contact)
+2. `#home`: small round photo (`photo.jpg`, falls back to "IV" initials) next to "Hello", intro, credentials as a plain list
+3. `#work`: intro paragraph, "Platforms" list (ServiceNow, Jira Service Management, Freshservice), then "What I can help you with" as the value chain. Each service appears under one activity; to move one, move its `<li>`.
+4. `#contact`: short intro on the left, Formspree form (name, email, message, `_gotcha` honeypot) on the right, submitted via fetch with an inline status message
+5. Footer with auto-updating year (and a TODO for an ITIL® trademark note)
 
 When adding a section, also add it to the nav and give it an `id` plus a matching anchor link.
 
@@ -42,6 +55,8 @@ When adding a section, also add it to the nav and give it an `id` plus a matchin
 - [ ] Add `card.jpg` (1280×800 social preview image, referenced in the `og:image` meta tag)
 - [ ] Replace `YOUR_FORM_ID` in the form `action` with the real Formspree form ID
 - [ ] Optional: LinkedIn link (commented-out placeholder at the bottom of the Contact section)
+- [ ] Contact panel: add a reply-time promise (TODO comment in `#contact`)
+- [ ] Footer: confirm PeopleCert's trademark wording, then make the note visible
 - [ ] Optional: favicon (`favicon.svg` or `favicon.ico` + `<link rel="icon">`)
 
 ## Workflow
