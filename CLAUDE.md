@@ -21,7 +21,7 @@ Colours are CSS variables in `:root`. Reuse them rather than hard-coding new col
 - Background `--paper` #eceee9 (cool grey-green), form surface `--sheet` #fafbf8, hairlines `--rule` #c9cec6, form field borders `--field` #767d84
 - Text `--ink` #1f2428 (13.4:1), secondary `--slate` #545c64 (5.8:1)
 - `--flow` #24479c (7.3:1): chain line, links, button
-- `--amber` #9c4a06 (5.3:1): only the Improve activity and the improvement loop line
+- `--amber` #9c4a06 (5.3:1): only the Improve activity, the improvement loop line and the border of an invalid form field
 - Every text pair must pass WCAG AA (4.5:1). Calculate it; don't guess.
 
 Type: one family, **Mona Sans** (variable, widths 75–125%). The width axis carries the personality:
@@ -40,7 +40,7 @@ Avoid these templated defaults: cream + serif + clay-red palettes, grids of iden
 1. Skip link, then sticky nav: name + anchor links (Home / Work / Contact)
 2. `#home`: small round photo (`photo.jpg`, falls back to "IV" initials) next to "Hello", intro, credentials as a plain list
 3. `#work`: intro paragraph, "Platforms" list (ServiceNow, Jira Service Management, Freshservice), then "What I can help you with" as the value chain. Each service appears under one activity; to move one, move its `<li>`.
-4. `#contact`: short intro on the left, Formspree form (name, email, message, `_gotcha` honeypot) on the right, submitted via fetch with an inline status message
+4. `#contact`: short intro on the left, Formspree form `meakzkky` (name, email, message, `_gotcha` honeypot) on the right, submitted via fetch with an inline status message that shows Formspree's own error messages. The plain `action`/`POST` stays as the no-JavaScript fallback; don't add Formspree's `@formspree/ajax` script.
 5. Footer with auto-updating year (and a TODO for an ITIL® trademark note)
 
 When adding a section, also add it to the nav and give it an `id` plus a matching anchor link.
@@ -53,7 +53,6 @@ When adding a section, also add it to the nav and give it an `id` plus a matchin
 ## Open TODOs
 - [ ] Add `photo.jpg` (portrait, square crop works best)
 - [ ] Add `card.jpg` (1280×800 social preview image, referenced in the `og:image` meta tag)
-- [ ] Replace `YOUR_FORM_ID` in the form `action` with the real Formspree form ID
 - [ ] Optional: LinkedIn link (commented-out placeholder at the bottom of the Contact section)
 - [ ] Contact panel: add a reply-time promise (TODO comment in `#contact`)
 - [ ] Footer: confirm PeopleCert's trademark wording, then make the note visible
