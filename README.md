@@ -8,13 +8,12 @@ Personal site, plain HTML, hosted for free on GitHub Pages.
 - `fonts/`: self-hosted Mona Sans and its license
 - `favicon.svg`, `robots.txt`, `sitemap.xml`
 - `CNAME`: tells GitHub Pages to serve the site on varsakevski.com
-- `photo.jpg`: your portrait
+- `photo.jpg`: your portrait, also used as the link-preview image
 - `first-hour-playbook.pdf`: the playbook linked from the Writing section
-- `card.jpg`: optional 1280×800 preview image used when the link is shared
 - `.github/workflows/checks.yml`: automatic checks on every push (HTML, links, accessibility)
 
 ## Go-live checklist
-1. **Preview image.** Optionally add `card.jpg` (1280×800) for link previews.
+1. **Preview image.** Link previews use `photo.jpg` (square, so it shows as a small thumbnail).
 2. **Contact form.** Done: the form posts to Formspree form `meakzkky`. Send one test message after go-live and confirm it in Formspree.
 3. **Repo visibility.** GitHub Pages works on a **private** repo only with a paid plan (GitHub Pro or higher). On GitHub Free, make the repo public first.
 4. **Turn on Pages.** Repo → Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`. Under Custom domain enter `varsakevski.com` and save.

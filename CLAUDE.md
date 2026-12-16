@@ -20,7 +20,7 @@ Hosted for free on **GitHub Pages** at https://varsakevski.com (served from the 
 - `styles.css`: all styles; `main.js`: all behaviour (loaded with `defer`)
 - `404.html`: not-found page (uses absolute `/` paths because Pages serves it at any URL)
 - `fonts/`: Mona Sans woff2 files (Google Fonts' latin and latin-ext subsets) and `OFL.txt` (their license, keep it)
-- `photo.jpg` (480×480 portrait), `first-hour-playbook.pdf` (Writing section)
+- `photo.jpg` (480×480 portrait, also the link-preview image via `og:image`), `first-hour-playbook.pdf` (Writing section)
 - `favicon.svg`, `robots.txt`, `sitemap.xml`, `CNAME`, `.nojekyll`
 - `.github/workflows/checks.yml` + `.htmlvalidate.json`, `.pa11yci.json`: CI checks
 
@@ -64,7 +64,6 @@ When adding a section, also add it to the nav and give it an `id` plus a matchin
 - Keep the ITIL/ITSM terminology accurate (e.g. "Incident Management", "Change Enablement" in ITIL 4).
 
 ## Open TODOs
-- [ ] Add `card.jpg` (1280×800 social preview image, referenced in the `og:image` meta tag)
 - [ ] Confirm the LinkedIn URL, then uncomment the link in `#contact` and add it as `"sameAs"` in the JSON-LD
 
 ## Workflow
